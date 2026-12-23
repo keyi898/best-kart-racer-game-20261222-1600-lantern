@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Drift — Paper Lantern Grand Prix</title>
+<style>
+  html, body {
+    margin: 0; height: 100%; overflow: hidden;
+    background: radial-gradient(120% 120% at 50% 30%, #1c2450 0%, #0d1128 62%, #070a1c 100%);
+    display: flex; align-items: center; justify-content: center;
+  }
+  #game {
+    display: block; touch-action: none; cursor: pointer;
+    border-radius: 10px;
+    box-shadow: 0 24px 80px rgba(0,0,0,0.65), 0 0 0 1px rgba(255,207,77,0.22), 0 0 90px rgba(255,160,60,0.14);
+  }
+  #status {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip-path: inset(50%); white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Lantern Drift, a kart racer around a lantern-lit night market. Drive with W A S D or arrow keys, hold Shift to drift, Space to use items, or hold the mouse to steer."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
